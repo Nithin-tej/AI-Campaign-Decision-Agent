@@ -1,0 +1,3 @@
+# Optional local media inspection. Core agent/evaluator use only Python stdlib.
+Pillow>=10.0
+opencv-python-headless>=4.9

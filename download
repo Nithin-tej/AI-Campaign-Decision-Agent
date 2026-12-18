@@ -1,0 +1,17 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+dataset/
+*.sqlite*
+*.db
+output*.csv
+*.zip
+*.log
+code/traces/
+code/evaluation/*.md
+.DS_Store
